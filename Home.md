@@ -71,4 +71,8 @@ Data Visulisation:
 * matplotlib as plt
 * seaboard as sns
 
+Other:
+* pandas as pd
+* numpy as np
+
 # References
