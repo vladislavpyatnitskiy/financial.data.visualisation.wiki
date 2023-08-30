@@ -21,5 +21,6 @@ Here you can find graphs such as:
 7. Plot of Value-at-Risk (VaR)
 
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Value-at-Risk%20graph.png?raw=true)
+
 8. Bubble Plot
 9. Heatmap
