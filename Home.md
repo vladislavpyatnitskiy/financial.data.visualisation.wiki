@@ -9,6 +9,8 @@ The objective of the following repository is to provide ideas for excellent grap
 
 Show performance
 
+R Code: `histPlot()` (fBasics library)
+
 ## 2. Barplot
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/barplot/Barplot.png?raw=true)
 
