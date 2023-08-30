@@ -42,6 +42,8 @@ Beta measures the impact of index values on a single stock. The closer the dots 
 ## 8. Bubble Plot
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/codeoutcome.png?raw=true)
 
+* Library: ggplot2, broom, tidyr, ggrepel
+
 ## 9. Heatmap
 ## 10. Dual Axis Chart
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Dual%20Axis%20Chart/Dual%20Axis%20Chart.png?raw=true)
