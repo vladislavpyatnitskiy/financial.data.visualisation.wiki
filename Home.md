@@ -15,3 +15,5 @@ Here you can find graphs such as:
 5. Stock's Beta Visualisation (measures the impact of index values on a single stock)
 6. Line Plot
 7. Plot of Value-at-Risk (VaR)
+8. Bubble Plot
+9. Heatmap
