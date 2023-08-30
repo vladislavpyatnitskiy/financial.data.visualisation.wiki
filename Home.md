@@ -50,4 +50,6 @@ Beta measures the impact of index values on a single stock. The closer the dots 
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Pie%20Chart/Pie%20Chart.png?raw=true)
 
 # Libraries
+### R
+### Python
 # References
