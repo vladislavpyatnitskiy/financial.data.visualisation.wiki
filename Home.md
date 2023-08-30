@@ -23,4 +23,5 @@ Here you can find graphs such as:
   ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Value-at-Risk%20graph.png?raw=true)
 
 8. Bubble Plot
+![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/codeoutcome.png?raw=true)
 9. Heatmap
