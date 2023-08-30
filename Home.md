@@ -21,6 +21,8 @@ It demonstrates the change in stocks' returns for the certain periods of time an
 
 This one is similar to barplot but focused on volatility of several securities. 
 
+R Code: `boxPlot()` (fBasics library)
+
 ## 4. QQ-plot 
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/QQ%20Plot/Q-Q%20Plot.png?raw=true)
 
