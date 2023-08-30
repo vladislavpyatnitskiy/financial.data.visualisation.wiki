@@ -17,7 +17,7 @@ The objective of the following repository is to provide ideas for excellent grap
 
 ## 4. QQ-plot 
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/QQ%20Plot/Q-Q%20Plot.png?raw=true)
-###Plot is a visualised evidence whether security's distribution is normally distributed or not. In first case it should perfectly lie on a red line. 
+### Plot is a visualised evidence whether security's distribution is normally distributed or not. In first case it should perfectly lie on a red line. 
 
 ## 5. Stock's Beta Visualisation
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Plot%20for%20Beta/Beta%20graph.png?raw=true)
