@@ -2,12 +2,12 @@ Welcome to the Data Visualisation for finance wiki!
 
 The objective of the following repository is to provide ideas for excellent graphs that can be utilised in financial and investment industries. 
 
-Here you can find graphs such as:
+# Here you can find graphs such as:
 
-1. Histogram (e.g. assess distribution)
+## 1. Histogram (e.g. assess distribution)
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/AIG%20Histogram.png?raw=true)
 
-2. Barplot
+## 2. Barplot
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/barplot/Barplot.png?raw=true)
 It demonstrates the change in stocks' returns for the certain periods of time and enables to compare their performance
 
