@@ -31,3 +31,5 @@ Here you can find graphs such as:
 10. Dual Axis Chart
 
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Dual%20Axis%20Chart/Dual%20Axis%20Chart.png?raw=true)
+
+11. Pie Chart
