@@ -10,3 +10,4 @@ Here you can find graphs such as:
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/barplot/Barplot.png?raw=true)
 3. Boxplot (as one of the examples how to show volatility and compare several securities)
 4. QQ-plot (whether security's distribution is normal or not)
+5. Stock's Beta Visualisation (measures the impact of index values on a single stock)
