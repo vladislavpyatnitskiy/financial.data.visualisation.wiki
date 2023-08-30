@@ -6,7 +6,8 @@ The objective of the following repository is to provide ideas for excellent grap
 
 ## 1. Histogram
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/AIG%20Histogram.png?raw=true)
-</(e.g. assess distribution)>
+
+Show performance
 
 ## 2. Barplot
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/barplot/Barplot.png?raw=true)
