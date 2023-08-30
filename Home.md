@@ -11,19 +11,23 @@ Show performance
 
 ## 2. Barplot
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/barplot/Barplot.png?raw=true)
-### It demonstrates the change in stocks' returns for the certain periods of time and enables to compare their performance
+
+It demonstrates the change in stocks' returns for the certain periods of time and enables to compare their performance
 
 ## 3. Boxplot
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Boxplot/Stocks%20Boxplot.png?raw=true)
-### This one is similar to barplot but focused on volatility of several securities. 
+
+This one is similar to barplot but focused on volatility of several securities. 
 
 ## 4. QQ-plot 
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/QQ%20Plot/Q-Q%20Plot.png?raw=true)
-###  Plot is a visualised evidence whether security's distribution is normally distributed or not. In first case it should perfectly lie on a red line. 
+
+Plot is a visualised evidence whether security's distribution is normally distributed or not. In first case it should perfectly lie on a red line. 
 
 ## 5. Stock's Beta Visualisation
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Plot%20for%20Beta/Beta%20graph.png?raw=true)
-### Beta measures the impact of index values on a single stock. The closer the dots to the line, the more significant the influence of the stock market on the share price.
+
+Beta measures the impact of index values on a single stock. The closer the dots to the line, the more significant the influence of the stock market on the share price.
 
 ## 6. Line Plot
 ## 7. Plot of Value-at-Risk (VaR)
