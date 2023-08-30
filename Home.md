@@ -5,7 +5,7 @@ The objective of the following repository is to provide ideas for excellent grap
 Here you can find graphs such as:
 
 1. Histogram (e.g. assess distribution)
-https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/AIG%20Histogram.png?raw=true
+![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/AIG%20Histogram.png?raw=true)
 2. Barplot (e.g. see change in stocks' returns for the certain periods of time)
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/barplot/Barplot.png?raw=true)
 3. Boxplot (as one of the examples how to show volatility and compare several securities)
