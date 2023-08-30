@@ -24,4 +24,5 @@ Here you can find graphs such as:
 
 8. Bubble Plot
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/codeoutcome.png?raw=true)
+
 9. Heatmap
