@@ -17,6 +17,8 @@ Here you can find graphs such as:
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/QQ%20Plot/Q-Q%20Plot.png?raw=true)
 
 5. Stock's Beta Visualisation (measures the impact of index values on a single stock)
+![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Plot%20for%20Beta/Beta%20graph.png?raw=true)
+
 6. Line Plot
 7. Plot of Value-at-Risk (VaR)
 
