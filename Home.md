@@ -9,7 +9,8 @@ The objective of the following repository is to provide ideas for excellent grap
 
 Show performance
 
-R Code: `histPlot()` (fBasics library)
+R Code: `histPlot()`
+Library: fBasics 
 
 ## 2. Barplot
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/barplot/Barplot.png?raw=true)
@@ -21,7 +22,8 @@ It demonstrates the change in stocks' returns for the certain periods of time an
 
 This one is similar to barplot but focused on volatility of several securities. 
 
-R Code: `boxPlot()` (fBasics library)
+R Code: `boxPlot()`
+Library: fBasics 
 
 ## 4. QQ-plot 
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/QQ%20Plot/Q-Q%20Plot.png?raw=true)
