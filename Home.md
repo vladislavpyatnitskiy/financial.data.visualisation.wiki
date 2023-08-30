@@ -51,5 +51,19 @@ Beta measures the impact of index values on a single stock. The closer the dots 
 
 # Libraries
 ### R
+
+Data Visulisation:
+ggplot2
+broom
+tidyr
+ggrepel
+dplyr
+
+Other:
+quantmod
+PortfolioAnalytics
+timeSeries
+fBasics
+
 ### Python
 # References
