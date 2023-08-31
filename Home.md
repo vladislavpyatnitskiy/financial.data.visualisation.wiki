@@ -91,6 +91,7 @@ Other:
 * PortfolioAnalytics
 * timeSeries
 * fBasics
+* fGarch
 
 ### Python
 
