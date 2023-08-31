@@ -8,7 +8,7 @@ Here you can find graphs such as:
 ## 1. Histogram
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/AIG%20Histogram.png?raw=true)
 
-Show performance
+It shows distribution of stock return what can tell about past performance. For example, negatively skewed distribution demonstrates recent strong negative returns as well positively skewed distribution with positive returns. If you are a contrarian investor who prefers stocks that recently dropped, you should look for ones with negatively skewed distributions. Momentum investors would prefer positively skewed distributions as they select stocks that have been performing good recently hoping that growth will continue.
 
 * R Code: `histPlot()`
 * Library: fBasics 
