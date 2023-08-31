@@ -52,6 +52,8 @@ Beta measures the impact of index values on a single stock. The closer the dots 
 ## 8. Bubble Plot
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/codeoutcome.png?raw=true)
 
+It is an extension of a standard risk and return graph where market capitalisation (cap) and industry infos are incorporated in graph. Market Cap is represented by the size of the bubble (the higher the cap, the bigger the bubble), whereas the industry is showed by the colour of the bubble.
+
 * R Code: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Risk%20and%20Return%20graph%20(Standard%20deviation).R
 * Library: ggplot2, broom, tidyr, ggrepel
 
