@@ -86,7 +86,7 @@ Other:
 
 Data Visulisation:
 * matplotlib as plt
-* seaboard as sns
+* seaborn as sns
 
 Other:
 * pandas as pd
