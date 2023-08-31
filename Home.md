@@ -47,6 +47,8 @@ Beta measures the impact of index values on a single stock. The closer the dots 
 ## 7. Plot of Value-at-Risk (VaR)
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Value-at-Risk%20graph.png?raw=true)
 
+Enables to visualise VaR for long positions.
+
 * R Code: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Value-at-Risk.R
 
 ## 8. Bubble Plot
@@ -61,10 +63,14 @@ It is an extension of a standard risk and return graph where market capitalisati
 ## 10. Dual Axis Chart
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Dual%20Axis%20Chart/Dual%20Axis%20Chart.png?raw=true)
 
+This chart is suitable for the comparison of the stock performance with index.  
+
 * R Code: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Dual%20Axis%20Chart/Dual%20Axis%20Chart.R
 
 ## 11. Pie Chart
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Pie%20Chart/Pie%20Chart.png?raw=true)
+
+It can be used for portfolio assessment.
 
 * R Code: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Pie%20Chart/Pie%20Chart.R
 
