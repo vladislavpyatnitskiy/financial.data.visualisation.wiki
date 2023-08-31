@@ -38,10 +38,10 @@ Plot is a visualised evidence whether security's distribution is normally distri
 * R Code: `qqnorm(lrtn)
 qqline(lrtn, col = "red")`
 
-## 5. Stock's Beta Visualisation
+## 5. Scatter Plot (Stock's Beta Visualisation)
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Plot%20for%20Beta/Beta%20graph.png?raw=true)
 
-Beta measures the impact of index values on a single stock. The closer the dots to the line, the more significant the influence of the stock market on the share price.
+Can be used to visualise Stock's Beta. Beta measures the impact of index values on a single stock. The closer the dots to the line, the more significant the influence of the stock market on the share price.
 
 * R Code: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Plot%20for%20Beta/Beta_for_stock.R
 
