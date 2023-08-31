@@ -33,7 +33,8 @@ This one is similar to barplot but focused on volatility of several securities.
 
 Plot is a visualised evidence whether security's distribution is normally distributed or not. In first case it should perfectly lie on a red line. 
 
-* R Code:
+* R Code: `qqnorm(lrtn)
+qqline(lrtn, col = "red")`
 
 ## 5. Stock's Beta Visualisation
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Plot%20for%20Beta/Beta%20graph.png?raw=true)
