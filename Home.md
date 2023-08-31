@@ -5,6 +5,8 @@ The objective of the following repository is to provide ideas for excellent grap
 
 Here you can find graphs such as:
 
+# Graphs & Charts 
+
 ## 1. Histogram
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/AIG%20Histogram.png?raw=true)
 
