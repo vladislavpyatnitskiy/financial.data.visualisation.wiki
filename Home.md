@@ -20,7 +20,8 @@ It shows distribution of stock return what can tell about past performance. For 
 
 It demonstrates the change in stocks' returns for the certain periods of time and enables to compare their performance
 
-* R Code: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/barplot/Bar_Plot.R
+* Default R Code: `barplot`
+* My R Code: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/barplot/Bar_Plot.R
 
 ## 3. Boxplot
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Boxplot/Stocks%20Boxplot.png?raw=true)
@@ -35,8 +36,9 @@ This one is similar to barplot but focused on volatility of several securities.
 
 Plot is a visualised evidence whether security's distribution is normally distributed or not. In first case it should perfectly lie on a red line. 
 
-* R Code: `qqnorm(lrtn)
+* Default R Code: `qqnorm(lrtn)
 qqline(lrtn, col = "red")`
+* My R code: QQ Plot/QQ plot.R
 
 ## 5. Scatter Plot (Stock's Beta Visualisation)
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Plot%20for%20Beta/Betaplot.png?raw=true)
