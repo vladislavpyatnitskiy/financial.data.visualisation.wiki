@@ -38,7 +38,7 @@ Plot is a visualised evidence whether security's distribution is normally distri
 
 * Default R Code: `qqnorm(lrtn)
 qqline(lrtn, col = "red")`
-* My R code: QQ Plot/QQ plot.R
+* My R code: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/QQ%20Plot/QQ%20plot.R
 
 ## 5. Scatter Plot (Stock's Beta Visualisation)
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Plot%20for%20Beta/Betaplot.png?raw=true)
@@ -48,6 +48,10 @@ Can be used to visualise Stock's Beta. Beta measures the impact of index values 
 * R Code: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Plot%20for%20Beta/Beta_for_stock.R
 
 ## 6. Line Plot
+
+* Default R code: `plot()`
+* My R code: 
+
 ## 7. Plot of Value-at-Risk (VaR)
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Value-at-Risk%20graph.png?raw=true)
 
