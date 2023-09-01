@@ -20,7 +20,7 @@ It shows distribution of stock return what can tell about past performance. For 
 
 It demonstrates the change in stocks' returns for the certain periods of time and enables to compare their performance
 
-* Default R Code: `barplot`
+* Default R Code: `barplot()`
 * My R Code: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/barplot/Bar_Plot.R
 
 ## 3. Boxplot
