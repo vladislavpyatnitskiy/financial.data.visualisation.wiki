@@ -72,15 +72,16 @@ Enables to visualise VaR for long positions.
 
 * R Code: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Line%20Plot/Value-at-Risk.R
 
-## 7. Heatmap
-## 8. Dual Axis Chart
+## 6.3 Dual Axis Chart
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Dual%20Axis%20Chart/Dual%20Axis%20Chart.png?raw=true)
 
 This chart is suitable for the comparison of the stock performance with index.  
 
 * R Code: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Dual%20Axis%20Chart/Dual%20Axis%20Chart.R
 
-## 9. Pie Chart
+## 7. Heatmap
+
+## 8. Pie Chart
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Pie%20Chart/Pie%20Chart.png?raw=true)
 
 It can be used for portfolio assessment.
