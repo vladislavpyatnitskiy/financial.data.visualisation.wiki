@@ -50,7 +50,10 @@ Can be used to visualise Stock's Beta. Beta measures the impact of index values 
 ## 6. Line Plot
 
 * Default R code: `plot()`
-* My R code: 
+### 6.1 Plot with Moving Average
+![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Line%20Plot/Line%20Plot.png?raw=true)
+
+* My R code: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Line%20Plot/Plot%20with%20MA.R
 
 ## 7. Plot of Value-at-Risk (VaR)
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Value-at-Risk%20graph.png?raw=true)
