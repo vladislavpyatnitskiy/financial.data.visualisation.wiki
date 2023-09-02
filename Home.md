@@ -88,6 +88,8 @@ It can be used for portfolio assessment.
 
 * R Code: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Pie%20Chart/Pie%20Chart.R
 
+## Statistics related plots
+
 # Libraries
 ### R
 
