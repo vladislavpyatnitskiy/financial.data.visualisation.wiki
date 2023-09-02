@@ -60,19 +60,25 @@ It is an extension of a standard risk and return graph where market capitalisati
 ## 6. Line Plot
 
 * Default R code: `plot()`
-### 6.1 Plot with Moving Average
+
+### 6.1 Single Stock Plot
+![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Line%20Plot/Plot.png?raw=true)
+
+• My R script: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Line%20Plot/Plot.R
+
+### 6.2 Plot with Moving Average
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Line%20Plot/Line%20Plot.png?raw=true)
 
 * My R code: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Line%20Plot/Plot%20with%20MA.R
 
-### 6.2 Plot of Value-at-Risk (VaR)
+### 6.3 Plot of Value-at-Risk (VaR)
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Line%20Plot/Value%20at%20Risk%20plot.png?raw=true)
 
 Enables to visualise VaR for long positions.
 
 * R Code: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Line%20Plot/Value-at-Risk.R
 
-### 6.3 Dual Axis Chart
+### 6.4 Dual Axis Chart
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Dual%20Axis%20Chart/Dual%20Axis%20Chart.png?raw=true)
 
 This chart is suitable for the comparison of the stock performance with index.  
