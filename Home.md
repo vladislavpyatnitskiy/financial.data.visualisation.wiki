@@ -70,7 +70,7 @@ It is an extension of a standard risk and return graph where market capitalisati
 
 Enables to visualise VaR for long positions.
 
-* R Code: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Value-at-Risk.R
+* R Code: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Line%20Plot/Value-at-Risk.R
 
 ## 8. Heatmap
 ## 9. Dual Axis Chart
