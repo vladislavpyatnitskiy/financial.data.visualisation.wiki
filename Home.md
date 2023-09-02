@@ -66,7 +66,7 @@ It is an extension of a standard risk and return graph where market capitalisati
 * My R code: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Line%20Plot/Plot%20with%20MA.R
 
 ## 7. Plot of Value-at-Risk (VaR)
-![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Value-at-Risk%20graph.png?raw=true)
+![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Line%20Plot/Value%20at%20Risk%20plot.png?raw=true)
 
 Enables to visualise VaR for long positions.
 
