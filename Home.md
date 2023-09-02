@@ -49,6 +49,14 @@ Can be used to visualise Stock's Beta. Beta measures the impact of index values 
 
 * R Code: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Plot%20for%20Beta/Beta_for_stock.R
 
+### 5.2 Bubble Plot
+![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/codeoutcome.png?raw=true)
+
+It is an extension of a standard risk and return graph where market capitalisation (cap) and industry infos are incorporated in graph. Market Cap is represented by the size of the bubble (the higher the cap, the bigger the bubble), whereas the industry is showed by the colour of the bubble.
+
+* R Code: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Risk%20and%20Return%20graph%20(Standard%20deviation).R
+* Library: ggplot2, broom, tidyr, ggrepel
+
 ## 6. Line Plot
 
 * Default R code: `plot()`
@@ -64,23 +72,15 @@ Enables to visualise VaR for long positions.
 
 * R Code: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Value-at-Risk.R
 
-## 8. Bubble Plot
-![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/codeoutcome.png?raw=true)
-
-It is an extension of a standard risk and return graph where market capitalisation (cap) and industry infos are incorporated in graph. Market Cap is represented by the size of the bubble (the higher the cap, the bigger the bubble), whereas the industry is showed by the colour of the bubble.
-
-* R Code: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Risk%20and%20Return%20graph%20(Standard%20deviation).R
-* Library: ggplot2, broom, tidyr, ggrepel
-
-## 9. Heatmap
-## 10. Dual Axis Chart
+## 8. Heatmap
+## 9. Dual Axis Chart
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Dual%20Axis%20Chart/Dual%20Axis%20Chart.png?raw=true)
 
 This chart is suitable for the comparison of the stock performance with index.  
 
 * R Code: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Dual%20Axis%20Chart/Dual%20Axis%20Chart.R
 
-## 11. Pie Chart
+## 10. Pie Chart
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Pie%20Chart/Pie%20Chart.png?raw=true)
 
 It can be used for portfolio assessment.
