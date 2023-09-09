@@ -89,6 +89,12 @@ This chart is suitable for the comparison of the stock performance with index.
 
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Line%20Plot/Plot%20with%20several%20instruments.png?raw=true)
 
+Plot of Stocks Performance
+
+![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Line%20Plot/Monte%20Carlo/Monte%20Plot.png)
+
+Plot with various simulated stock performance scenarios
+
 * My R script: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Line%20Plot/Line%20Plot%20with%20several%20securities.R
 
 ## 7. Heatmap
