@@ -79,13 +79,16 @@ Enables to visualise VaR for long positions.
 * R Code: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Line%20Plot/Value-at-Risk.R
 
 ### 6.4 Dual Axis Chart
+
+This chart is suitable for the comparison of the stock performance with index.
+
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Dual%20Axis%20Chart/Dual%20Axis%20Chart.png?raw=true)
+
+* R Code: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Dual%20Axis%20Chart/Dual%20Axis%20Chart.R
 
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Dual%20Axis%20Chart/Dual%20Axis%20Plot.png?raw=true)
 
-This chart is suitable for the comparison of the stock performance with index.  
-
-* R Code: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Dual%20Axis%20Chart/Dual%20Axis%20Chart.R
+* R Code: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Dual%20Axis%20Chart/Alternative%20script%20for%20Dual%20Plot.R
 
 ### 6.5 Multiple Line Plot
 
