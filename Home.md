@@ -18,7 +18,7 @@ It shows distribution of stock return what can tell about past performance. For 
 ## 2. Barplot
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/barplot/Barplot.png?raw=true)
 
-It demonstrates the change in stocks' returns for the certain periods of time and enables to compare their performance
+It demonstrates the change in stocks' returns for the certain periods of time and enables to compare their performance. The default script does not sort parameters both ascending and descending correctly so some improvements have been completed to make script flawless.
 
 * Default R Code: `barplot()`
 * My R Code: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/barplot/Bar_Plot.R
