@@ -80,7 +80,7 @@ Enables to visualise VaR for long positions.
 
 ### 6.4 Dual Axis Chart
 
-This chart is suitable for the comparison of the stock performance with index.
+This chart is suitable for the comparison of two tickers. For example, comparison of stock and its index or commodity it relies on. It would not be suitable for comparison of several securities where Multiple Line Plot suits much better.
 
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Dual%20Axis%20Chart/Dual%20Axis%20Chart.png?raw=true)
 
@@ -94,11 +94,13 @@ This chart is suitable for the comparison of the stock performance with index.
 
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Line%20Plot/Plot%20with%20several%20instruments.png?raw=true)
 
-Plot of Stocks Performance
+This plot is the best when comparing performance of more than two securities, as it shows real value changes for time. It enables to evaluate industry peer performance and indicate winners and outsiders of current market conditions.
+
+Plot with various simulated stock performance scenarios
 
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Line%20Plot/Monte%20Carlo/Monte%20Plot.png)
 
-Plot with various simulated stock performance scenarios
+Another possible option for application is visualisation of Monte Carlo Simulation which is based on both stochastic processes and previous security dynamics. 
 
 * My R script: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Line%20Plot/Line%20Plot%20with%20several%20securities.R
 
