@@ -130,6 +130,7 @@ Data Visulisation:
 * tidyr
 * ggrepel
 * dplyr
+* latticeExtra
 
 Other:
 * quantmod
