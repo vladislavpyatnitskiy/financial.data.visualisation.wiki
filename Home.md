@@ -7,49 +7,16 @@ Here you can find graphs such as:
 
 # Plots & Charts 
 
-## 1. Histogram
-![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/AIG%20Histogram.png?raw=true)
+## 1. Scatter Plot 
 
-It shows distribution of stock return what can tell about past performance. For example, negatively skewed distribution demonstrates recent strong negative returns as well positively skewed distribution with positive returns. If you are a contrarian investor who prefers stocks that recently dropped, you should look for ones with negatively skewed distributions. Momentum investors would prefer positively skewed distributions as they select stocks that have been performing good recently hoping that growth will continue. Red line represents normal distribution enabling to evaluate approximate properties of generated histogram.
-
-* R Code: `histPlot()`
-* Library: fBasics 
-
-## 2. Barplot
-![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/barplot/Barplot.png?raw=true)
-
-It demonstrates the change in stocks' returns for the certain periods of time and enables to compare their performance. The default script does not sort parameters both ascending and descending correctly so some improvements have been completed to make script flawless.
-
-* Default R Code: `barplot()`
-* My R Code: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/barplot/Bar_Plot.R
-
-## 3. Boxplot
-![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Boxplot/Stocks%20Boxplot.png?raw=true)
-
-This one is similar to barplot but focused on volatility of several securities. 
-
-* R Code: `boxPlot()`
-* Library: fBasics 
-
-## 4. QQ-plot 
-![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/QQ%20Plot/Q-Q%20Plot.png?raw=true)
-
-Plot is a visualised evidence whether security's distribution is normally distributed or not. In first case it should perfectly lie on a red line. 
-
-* Default R Code: `qqnorm(lrtn)
-qqline(lrtn, col = "red")`
-* My R code: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/QQ%20Plot/QQ%20plot.R
-
-## 5. Scatter Plot 
-
-### 5.1 Stock's Beta Visualisation
+### 1.1 Stock's Beta Visualisation
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Plot%20for%20Beta/Betaplot.png?raw=true)
 
 Can be used to visualise Stock's Beta. Beta measures the impact of index values on a single stock. The closer the dots to the line, the more significant the influence of the stock market on the share price.
 
 * R Code: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Plot%20for%20Beta/Beta_for_stock.R
 
-### 5.2 Bubble Plot
+### 1.2 Bubble Plot
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/codeoutcome.png?raw=true)
 
 It is an extension of a standard risk and return graph where market capitalisation (cap) and industry infos are incorporated in graph. Market Cap is represented by the size of the bubble (the higher the cap, the bigger the bubble), whereas the industry is showed by the colour of the bubble.
@@ -57,28 +24,28 @@ It is an extension of a standard risk and return graph where market capitalisati
 * R Code: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Risk%20and%20Return%20graph%20(Standard%20deviation).R
 * Library: ggplot2, broom, tidyr, ggrepel
 
-## 6. Line Plot
+## 2. Line Plot
 
 * Default R code: `plot()`
 
-### 6.1 Single Stock Plot
+### 2.1 Single Stock Plot
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Line%20Plot/Plot.png?raw=true)
 
 • My R script: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Line%20Plot/Plot.R
 
-### 6.2 Plot with Moving Average
+### 2.2 Plot with Moving Average
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Line%20Plot/Line%20Plot.png?raw=true)
 
 * My R code: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Line%20Plot/Plot%20with%20MA.R
 
-### 6.3 Plot of Value-at-Risk (VaR)
+### 2.3 Plot of Value-at-Risk (VaR)
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Line%20Plot/Value%20at%20Risk%20plot.png?raw=true)
 
 Enables to visualise VaR for long positions.
 
 * R Code: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Line%20Plot/Value-at-Risk.R
 
-### 6.4 Dual Axis Chart
+### 2.4 Dual Axis Chart
 
 This chart is suitable for the comparison of two tickers. For example, comparison of stock and its index or commodity it relies on. It would not be suitable for comparison of several securities where Multiple Line Plot suits much better.
 
@@ -90,7 +57,7 @@ This chart is suitable for the comparison of two tickers. For example, compariso
 
 * R Code: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Dual%20Axis%20Chart/Alternative%20script%20for%20Dual%20Plot.R
 
-### 6.5 Multiple Line Plot
+### 2.5 Multiple Line Plot
 
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Line%20Plot/Plot%20with%20several%20instruments.png?raw=true)
 
@@ -102,22 +69,55 @@ Another possible option for application is visualisation of Monte Carlo Simulati
 
 * My R script: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Line%20Plot/Line%20Plot%20with%20several%20securities.R
 
-## 7. Heatmap
-
-![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Heatmap/Heatmap.png?raw=true)
-
-* My R script: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Heatmap/Heatmap%20script.R
-
-## 8. Pie Chart
+## 3. Pie Chart
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Pie%20Chart/Pie%20Chart.png?raw=true)
 
 It can be used for portfolio assessment.
 
 * R Code: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Pie%20Chart/Pie%20Chart.R
 
-## 9. Statistics related plots
+## 4. Statistics related plots
+
+### 4.1 Histogram
+![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/AIG%20Histogram.png?raw=true)
+
+It shows distribution of stock return what can tell about past performance. For example, negatively skewed distribution demonstrates recent strong negative returns as well positively skewed distribution with positive returns. If you are a contrarian investor who prefers stocks that recently dropped, you should look for ones with negatively skewed distributions. Momentum investors would prefer positively skewed distributions as they select stocks that have been performing good recently hoping that growth will continue. Red line represents normal distribution enabling to evaluate approximate properties of generated histogram.
+
+* R Code: `histPlot()`
+* Library: fBasics 
+
+### 4.2 Barplot
+![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/barplot/Barplot.png?raw=true)
+
+It demonstrates the change in stocks' returns for the certain periods of time and enables to compare their performance. The default script does not sort parameters both ascending and descending correctly so some improvements have been completed to make script flawless.
+
+* Default R Code: `barplot()`
+* My R Code: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/barplot/Bar_Plot.R
+
+### 4.3 Boxplot
+![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Boxplot/Stocks%20Boxplot.png?raw=true)
+
+This one is similar to barplot but focused on volatility of several securities. 
+
+* R Code: `boxPlot()`
+* Library: fBasics 
+
+### 4.4 QQ-plot 
+![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/QQ%20Plot/Q-Q%20Plot.png?raw=true)
+
+Plot is a visualised evidence whether security's distribution is normally distributed or not. In first case it should perfectly lie on a red line. 
+
+* Default R Code: `qqnorm(lrtn)
+qqline(lrtn, col = "red")`
+* My R code: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/QQ%20Plot/QQ%20plot.R
+
+### 4.5 Heatmap
+![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Heatmap/Heatmap.png?raw=true)
+
+* My R script: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Heatmap/Heatmap%20script.R
 
 # Libraries
+
 ### R
 
 Data Visulisation:
