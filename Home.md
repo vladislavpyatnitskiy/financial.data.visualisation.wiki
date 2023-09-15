@@ -104,6 +104,10 @@ Another possible option for application is visualisation of Monte Carlo Simulati
 
 ## 7. Heatmap
 
+![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Heatmap/Heatmap.png?raw=true)
+
+* My R script: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Heatmap/Heatmap%20script.R
+
 ## 8. Pie Chart
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Pie%20Chart/Pie%20Chart.png?raw=true)
 
