@@ -146,4 +146,6 @@ Other:
 
 # References
 
+Würtz, D. et al. (2014) Basic R for Finance. publication. Zurich: Finance Online GmbH, pp. 182–185. 
+
 # Appendix
