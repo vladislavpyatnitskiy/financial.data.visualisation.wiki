@@ -145,6 +145,8 @@ Other:
 
 # References
 
+Daróczi, G. (2013) Introduction to R for quantitative finance: Solve a diverse range of problems with R, one of the most powerful tools for Quantitative Finance. Birmingham, UK: Packt Publishing.
+
 Würtz, D. et al. (2014) Basic R for Finance. publication. Zurich: Finance Online GmbH, pp. 182–185. 
 
 # Appendix
