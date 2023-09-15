@@ -13,12 +13,14 @@ The objective of the following repository is to provide ideas for excellent grap
 
 Can be used to visualise Stock's Beta. Beta measures the impact of index values on a single stock. The closer the dots to the line, the more significant the influence of the stock market on the share price.
 
-* R Code: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Plot%20for%20Beta/Beta_for_stock.R
+I have modified the script so now it can be used to plot this kind of scatter plot for more than one column at the time. Therefore, when typing time series dataset, you will get plots for all securities in it.
+
+* My R Script: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Plot%20for%20Beta/Beta_for_stock.R
 
 ### 1.2 Bubble Plot
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/codeoutcome.png?raw=true)
 
-It is an extension of a standard risk and return graph where market capitalisation (cap) and industry infos are incorporated in graph. Market Cap is represented by the size of the bubble (the higher the cap, the bigger the bubble), whereas the industry is showed by the colour of the bubble.
+It is an extension of a standard risk and return graph where market capitalisation (cap) and industry infos are incorporated in graph. Market Cap is represented by the size of the bubble (the higher the cap, the bigger the bubble), whereas the industry is showed by the colour of the bubble. The application was inspired by TED lectures and "Factfulness" of Swedish statistician Hans Rosling.
 
 * R Code: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Risk%20and%20Return%20graph%20(Standard%20deviation).R
 * Library: ggplot2, broom, tidyr, ggrepel
@@ -96,7 +98,7 @@ It demonstrates the change in stocks' returns for the certain periods of time an
 ### 4.3 Boxplot
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Boxplot/Stocks%20Boxplot.png?raw=true)
 
-This one is similar to barplot but focused on volatility of several securities. 
+This one is similar to barplot but focused on volatility of several securities and enable to identify outliers in data.
 
 * R Code: `boxPlot()`
 * Library: fBasics 
@@ -104,7 +106,7 @@ This one is similar to barplot but focused on volatility of several securities.
 ### 4.4 QQ-plot 
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/QQ%20Plot/Q-Q%20Plot.png?raw=true)
 
-Plot is a visualised evidence whether security's distribution is normally distributed or not. In first case it should perfectly lie on a red line. 
+Plot is a visualised evidence whether security's distribution is normally distributed or not (sort of visual version of Shapiro or Jarque Bera tests). In first case it should perfectly lie on a red line. When ends of the distribution line moving away from a general line proves data is not normally distributed.
 
 * Default R Code: `qqnorm(lrtn)
 qqline(lrtn, col = "red")`
@@ -112,6 +114,8 @@ qqline(lrtn, col = "red")`
 
 ### 4.5 Heatmap
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Heatmap/Heatmap.png?raw=true)
+
+Visualised version of correlation table. Feature of the heatmap as it makes more clear for audience to see weak and strong correlations between certain things. For this particular example, weak correlation is positive sign as it is an indicator to add weakly correlated pairs to portfolio because security may decrease unsystematic risk.
 
 * My R script: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Heatmap/Heatmap%20script.R
 
