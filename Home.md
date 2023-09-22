@@ -98,11 +98,11 @@ It demonstrates the change in stocks' returns for the certain periods of time an
 ### 4.3 Boxplot
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Boxplot/Stocks%20Boxplot.png?raw=true)
 
-This one is similar to barplot but focused on volatility of several securities and enable to identify outliers in data.
+This one is similar to barplot but focused on volatility of several securities and enable to identify outliers in data. In default and fBasics scripts finance data should be extracted and cleaned prior plotting, while I modified it in a way it is only required to type tickers, time period and title inside a function. Therefore, plot process is more convenient especially if it is a frequent activity. 
 
 * Default R Code: `boxplot()`
 * fBasics R Code: `boxPlot()`
- 
+* My R Script: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Boxplot/Boxplot.R
 
 ### 4.4 QQ-plot 
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/QQ%20Plot/Q-Q%20Plot.png?raw=true)
