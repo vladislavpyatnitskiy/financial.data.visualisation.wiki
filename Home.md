@@ -64,7 +64,7 @@ This chart is suitable for the comparison of two tickers. For example, compariso
 
 This plot is the best when comparing performance of more than two securities, as it shows real value changes for time. It enables to evaluate industry peer performance and indicate winners and outsiders of current market conditions.
 
-![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Line%20Plot/Monte%20Carlo/Monte%20Plot.png)
+![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Line%20Plot/Monte%20Carlo/Monte%20Plot.jpeg?raw=true)
 
 Another possible option for application is visualisation of Monte Carlo Simulation which is based on both stochastic processes and previous security dynamics. 
 
