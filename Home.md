@@ -20,9 +20,10 @@ I have modified the script so now it can be used to plot this kind of scatter pl
 ### 1.2 Bubble Plot
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/codeoutcome.png?raw=true)
 
-It is an extension of a standard risk and return graph where market capitalisation (cap) and industry infos are incorporated in graph. Market Cap is represented by the size of the bubble (the higher the cap, the bigger the bubble), whereas the industry is showed by the colour of the bubble. The application was inspired by TED lectures and "Factfulness" of Swedish statistician Hans Rosling.
+It is an extended version of standard risk and return graph where market capitalisation (cap) and industry infos are incorporated into graph. Market Cap is represented by the size of the dot or bubble (the higher the cap, the bigger the bubble), whereas the industry is showed by the colour of the bubble. The application was inspired by TED lectures and "Factfulness" of Swedish statistician Hans Rosling.
 
 * R Code: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Risk%20and%20Return%20graph%20(Standard%20deviation).R
+
 * Library: ggplot2, broom, tidyr, ggrepel
 
 ## 2. Line Plot
@@ -39,10 +40,10 @@ It is an extension of a standard risk and return graph where market capitalisati
 
 * My R code: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Line%20Plot/Plot%20with%20MA.R
 
-### 2.3 Plot of Value-at-Risk (VaR)
+### 2.3 Plot of Returns and Value-at-Risk (VaR)
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Line%20Plot/Value%20at%20Risk%20plot.png?raw=true)
 
-Enables to visualise VaR for long positions.
+It is also possible to visualise returns via line plot. It shows volatility of the security and might be applied to compare two securities. In addition other parameters can be shown, for example, VaR for long positions.
 
 * R Code: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Line%20Plot/Value-at-Risk.R
 
