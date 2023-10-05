@@ -38,6 +38,8 @@ It is an extended version of standard risk and return graph where market capital
 ### 2.2 Plot with Moving Average
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Line%20Plot/Line%20Plot.png?raw=true)
 
+Script is an extension of function of quantmod library, which enables to visualise 50 and 200 days moving average together with main line plot. 
+
 * My R code: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Line%20Plot/Plot%20with%20MA.R
 
 ### 2.3 Plot of Returns and Value-at-Risk (VaR)
