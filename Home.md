@@ -26,8 +26,10 @@ It is an extended version of standard risk and return graph where market capital
 
 * Library: ggplot2, broom, tidyr, ggrepel
 
-### 1.3 3D Scatter Plot
+### 1.3 3D Bubble Plot
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Scatter%20Plot/3D%20Scatter%20Plot.png?raw=true)
+
+Standard Scatter Plot is frequently used to visualise risk and return of securities, where risk is represented either by standard deviation or beta. Therefore, I think it is interesting solution to combine both of these risk metrics to see a whole picture. As standard deviation is a measure of total risk and beta of systematic risk, investor might find new insights for portfolio.
 
 * R Libraries: Plotly, Tidyverse
 
