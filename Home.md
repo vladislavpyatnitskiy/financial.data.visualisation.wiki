@@ -26,6 +26,13 @@ It is an extended version of standard risk and return graph where market capital
 
 * Library: ggplot2, broom, tidyr, ggrepel
 
+1.3 3D Scatter Plot
+![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Scatter%20Plot/3D%20Scatter%20Plot.png?raw=true)
+
+R Libraries: Plotly, Tidyverse
+
+* R script: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Scatter%20Plot/3D%20Scatter%20Plot.R
+
 ## 2. Line Plot
 
 * Default R code: `plot()`
