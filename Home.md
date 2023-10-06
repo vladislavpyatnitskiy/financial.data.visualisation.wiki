@@ -30,6 +30,7 @@ It is an extended version of standard risk and return graph where market capital
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Scatter%20Plot/3D%20Scatter%20Plot.png?raw=true)
 
 R Libraries: Plotly, Tidyverse
+Python Libraries: plotly.express as px
 
 * R script: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Scatter%20Plot/3D%20Scatter%20Plot.R
 
@@ -156,6 +157,7 @@ Other:
 Data Visulisation:
 * matplotlib as plt
 * seaborn as sns
+* plotly.express as px
 
 Other:
 * pandas as pd
