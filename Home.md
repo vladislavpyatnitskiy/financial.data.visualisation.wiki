@@ -54,10 +54,11 @@ Script is an extension of function of quantmod library, which enables to visuali
 * My R code: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Line%20Plot/Plot%20with%20MA.R
 
 ### 2.3 Drawdown Plot
+![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Line%20Plot/Drawdown%20Plot.png?raw=true)
 
 Used to concentrate on asset price/return decrease. It shows either prices lower than specified or negative return values so troughs are clearly seen.
 
-* R script: to be written
+* R script: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Line%20Plot/Drawdown%20Płot.R
 
 ### 2.4 Plot of Returns and Value-at-Risk (VaR)
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Line%20Plot/Value%20at%20Risk%20plot.png?raw=true)
