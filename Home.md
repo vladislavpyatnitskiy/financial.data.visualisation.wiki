@@ -53,14 +53,20 @@ Script is an extension of function of quantmod library, which enables to visuali
 
 * My R code: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Line%20Plot/Plot%20with%20MA.R
 
-### 2.3 Plot of Returns and Value-at-Risk (VaR)
+### 2.3 Drawdown Plot
+
+Used to concentrate on asset price/return decrease. It shows either prices lower than specified or negative return values so troughs are clearly seen.
+
+* R script: to be written
+
+### 2.4 Plot of Returns and Value-at-Risk (VaR)
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Line%20Plot/Value%20at%20Risk%20plot.png?raw=true)
 
 It is also possible to visualise returns via line plot. It shows volatility of the security and might be applied to compare two securities. In addition other parameters can be shown, for example, VaR for long positions.
 
 * R Code: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Line%20Plot/Value-at-Risk.R
 
-### 2.4 Dual Axis Chart
+### 2.5 Dual Axis Chart
 
 This chart is suitable for the comparison of two tickers. For example, comparison of stock and its index or commodity it relies on. It would not be suitable for comparison of several securities where Multiple Line Plot suits much better.
 
@@ -72,7 +78,7 @@ This chart is suitable for the comparison of two tickers. For example, compariso
 
 * R Code: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Dual%20Axis%20Chart/Alternative%20script%20for%20Dual%20Plot.R
 
-### 2.5 Multiple Line Plot
+### 2.6 Multiple Line Plot
 
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Line%20Plot/Plot%20with%20several%20instruments.png?raw=true)
 
