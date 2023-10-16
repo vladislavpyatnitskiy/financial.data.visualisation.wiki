@@ -105,6 +105,7 @@ It can be used for portfolio assessment.
 ### 4.1 Histogram
 
 fBasics Histogram
+
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/AIG%20Histogram.png?raw=true)
 
 My Script Histogram
