@@ -107,8 +107,9 @@ It can be used for portfolio assessment.
 
 It shows distribution of stock return what can tell about past performance. For example, negatively skewed distribution demonstrates recent strong negative returns as well positively skewed distribution with positive returns. If you are a contrarian investor who prefers stocks that recently dropped, you should look for ones with negatively skewed distributions. Momentum investors would prefer positively skewed distributions as they select stocks that have been performing good recently hoping that growth will continue. Red line represents normal distribution enabling to evaluate approximate properties of generated histogram.
 
-* Default R script : `hist()`
-* fBasics R script: `histPlot()`
+• Default R script : `hist()`
+• fBasics R script: `histPlot()`
+• My R script: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Histogram/Own%20Hist%20Script.R
 
 ### 4.2 Barplot
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/barplot/Barplot.png?raw=true)
