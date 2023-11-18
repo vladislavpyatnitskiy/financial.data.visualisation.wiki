@@ -4,6 +4,8 @@ Welcome to the Data Visualisation for finance wiki!
 
 The objective of the following repository is to provide ideas for excellent graphs that can be utilised in finance. 
 
+FYI: almost all links are unavailable as repository has different name when addresses have been copied. Please find necessary script in Code section. Thank you for understanding.
+
 # Plots & Charts 
 
 ## 1. Scatter Plot 
