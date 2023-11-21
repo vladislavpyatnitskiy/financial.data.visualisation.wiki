@@ -42,7 +42,7 @@ Standard Scatter Plot is frequently used to visualise risk and return of securit
 
 * Python Libraries: plotly.express as px
 
-* R script: https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Scatter%20Plot/3D%20Scatter%20Plot.R
+* R script: https://github.com/vladislavpyatnitskiy/financial.data.visualisation/blob/main/Scatter%20Plot/3D%20Scatter%20Plot.R
 
 ## 2. Line Plot
 
