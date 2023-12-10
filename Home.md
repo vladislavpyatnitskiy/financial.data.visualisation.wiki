@@ -23,6 +23,8 @@ I have modified the script so now it can be used to plot this kind of scatter pl
 
 ![](https://github.com/vladislavpyatnitskiy/financial.data.visualisation/blob/main/Scatter%20Plot/Risk%20%26%20Return%20Plot.png)
 
+![](https://github.com/vladislavpyatnitskiy/financial.data.visualisation/blob/main/Scatter%20Plot/Risk%20&%20Return%20(Beta).png?raw=true)
+
 * My R Script: https://github.com/vladislavpyatnitskiy/financial.data.visualisation/blob/main/Scatter%20Plot/Scatter%20Plot%20for%20Risk%20%26%20Return.R
 
 ### 1.3 Bubble Plot
