@@ -38,6 +38,8 @@ It is an extended version of standard risk and return graph where market capital
 
 3D version of a Scatter Plot where it is possible to visually evaluate the impact of 2 factors on the security.
 
+* R script: https://github.com/vladislavpyatnitskiy/financial.data.visualisation/blob/main/Scatter%20Plot/Scatter%20Plot%203D.R
+
 * R Libraries: Plotly, quantmod
 
 ### 1.5 3D Bubble Plot
