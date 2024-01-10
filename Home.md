@@ -21,6 +21,8 @@ I have modified the script so now it can be used to plot this kind of scatter pl
 
 ### 1.2 Scatter Plot of Risk & Return 
 
+### 1.2.1 Scatter Plot using default tools
+
 ![](https://github.com/vladislavpyatnitskiy/financial.data.visualisation/blob/main/Scatter%20Plot/Risk%20%26%20Return%20Plot.png)
 
 ![](https://github.com/vladislavpyatnitskiy/financial.data.visualisation/blob/main/Scatter%20Plot/Risk%20&%20Return%20(Beta).png?raw=true)
@@ -28,6 +30,10 @@ I have modified the script so now it can be used to plot this kind of scatter pl
 * My R Script: https://github.com/vladislavpyatnitskiy/financial.data.visualisation/blob/main/Scatter%20Plot/Scatter%20Plot%20for%20Risk%20%26%20Return.R
 
 * My R Script: https://github.com/vladislavpyatnitskiy/financial.data.visualisation/blob/main/Scatter%20Plot/Risk%20%26%20Return%20Plot%20(Beta).R
+
+### 1.2.2 Scatter Plot via ggplot2 package
+
+![](https://github.com/vladislavpyatnitskiy/financial.data.visualisation/blob/main/Scatter%20Plot/Scatter%20via%20ggplot2.png?raw=true)
 
 ### 1.3 Bubble Plot
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/codeoutcome.png?raw=true)
