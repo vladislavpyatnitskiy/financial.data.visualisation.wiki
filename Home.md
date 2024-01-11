@@ -35,6 +35,8 @@ I have modified the script so now it can be used to plot this kind of scatter pl
 
 ![](https://github.com/vladislavpyatnitskiy/financial.data.visualisation/blob/main/Scatter%20Plot/Scatter%20via%20ggplot2.png?raw=true)
 
+![](https://github.com/vladislavpyatnitskiy/financial.data.visualisation/blob/main/Scatter%20Plot/Risk%20&%20Return%20(Beta)%20via%20ggplot2.png?raw=true)
+
 ### 1.3 Bubble Plot
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/codeoutcome.png?raw=true)
 
