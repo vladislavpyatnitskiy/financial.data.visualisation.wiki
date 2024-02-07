@@ -122,6 +122,13 @@ Another possible option for application is visualisation of Monte Carlo Simulati
 * My R script: https://github.com/vladislavpyatnitskiy/Risk-Management-Analytics/blob/main/Monte%20Carlo%20Method.R
 
 ## 3. Pie Chart
+
+![](https://github.com/vladislavpyatnitskiy/financial.data.visualisation/blob/main/Pie%20Chart/Top%20Institutional%20Holders%20Pie%20Plot.png?raw=true)
+
+This kind of plot can be utilised to show Major Institutional Holders of companies
+
+My R Script: https://github.com/vladislavpyatnitskiy/financial.data.visualisation/blob/main/Pie%20Chart/Top%20Institutional%20Holders%20Pie%20Chart.R
+
 ![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/Pie%20Chart/Pie%20Chart.png?raw=true)
 
 It can be used for portfolio assessment.
