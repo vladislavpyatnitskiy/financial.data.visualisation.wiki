@@ -38,7 +38,7 @@ I have modified the script so now it can be used to plot this kind of scatter pl
 ![](https://github.com/vladislavpyatnitskiy/financial.data.visualisation/blob/main/Scatter%20Plot/Risk%20&%20Return%20(Beta)%20via%20ggplot2.png?raw=true)
 
 ### 1.3 Bubble Plot
-![](https://github.com/vladislavpyatnitskiy/Data-Visualisation-for-finance-in-R/blob/main/codeoutcome.png?raw=true)
+![](https://github.com/vladislavpyatnitskiy/financial.data.visualisation/blob/main/Scatter%20Plot/DJIA%2030%20Bubble%20Plot.png?raw=true)
 
 It is an extended version of standard risk and return graph where market capitalisation (cap) and industry infos are incorporated into graph. Market Cap is represented by the size of the dot or bubble (the higher the cap, the bigger the bubble), whereas the industry is showed by the colour of the bubble. The application was inspired by TED lectures and "Factfulness" of Swedish statistician Hans Rosling.
 
